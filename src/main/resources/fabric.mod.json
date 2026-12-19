@@ -1,0 +1,24 @@
+{
+	"schemaVersion": 1,
+	"id": "ghastbot",
+	"version": "${version}",
+	"name": "Ghast Bot",
+	"description": "Press a key to toggle: flies to nearby ghasts, kills them with your sword, then runs /ec and stores the ghast tears and gunpowder.",
+	"authors": [
+		"You"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/ghastbot/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.ghastbot.client.GhastBotClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.0",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
